@@ -29,11 +29,14 @@ formStudentReg.addEventListener("submit", e => {
         document.getElementById("lastNameError").style.display = "none";
     }
     
-    // If valid, process the data
-    if (isValid) {
-        console.log(`Welcome, ${firstName} ${lastName}!`);
-        formStudentReg.reset(); // Clears all fields
-    }
+   if (isValid) {
+
+console.log(`Welcome, ${firstName} ${lastName}!`);
+
+// redireciona para página de sucesso
+window.location.href = "sucess.html";
+
+}
 });
 
 function validateEmail(email) {
